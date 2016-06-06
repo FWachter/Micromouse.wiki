@@ -168,7 +168,7 @@ The user will be asked to input a new path aggression, and the solutions display
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression4.png" height="230px"/>
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression5.png" height="230px"/>
 </p>
->   Blue: A* Solution      Magenta: Convex Decimator Solution      Black: Polynomial Solution
+>     Blue: A* Solution | Magenta: Convex Decimator Solution | Black: Polynomial Solution
 
 
 # Helpful Links
