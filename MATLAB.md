@@ -161,14 +161,14 @@ The aggression of the optimized path on turns can be changed by running the foll
 astar.changePathAgression
 ```
 
-The user will be asked to input a new path aggression, and the solutions displaying on the figure will be updated. This aggression value represents what order of a polynomial will be fitted to the convex decimator solution. Lower values will produce more aggressive turns. Below is an example of three different aggression values for a given solution. The aggression values for the graphs below are 3, 4, and 5 from left to right.
+The user will be asked to input a new path aggression, and the solutions displaying on the figure will be updated. This aggression value represents what order of a polynomial will be fitted to the convex decimator solution. Lower values will produce more aggressive turns. Below is an example of three different aggression values for a given solution. The aggression values for the graphs below are 3 (top left, third-order polynomial), 4 (top right, fourth-order polynomial), and 5 (bottom, fifth-order polynomial).
 
 <p align="center">
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression3.png" height="230px"/>
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression4.png" height="230px"/>
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression5.png" height="230px"/>
 </p>
->       Blue: A* Solution      Magenta: Convex Decimator Solution      Black: Polynomial Solution
+>   Blue: A* Solution      Magenta: Convex Decimator Solution      Black: Polynomial Solution
 
 
 # Helpful Links
