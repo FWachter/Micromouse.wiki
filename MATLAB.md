@@ -129,9 +129,9 @@ astar.displayOptimizedSolution; % show the smoothed polynomial solution
 The solution, convex decimator solution, and the smoothed polynomial can also be removed from the figure using the following functions:
 
 ```
-astar.removeSolution;
-astar.removeCutCornerPath;
-astar.removeOptimizedSolution;
+astar.removeSolution; % Remove A* solution
+astar.removeCutCornerPath; % Remove convex decimator solution
+astar.removeOptimizedSolution; % Remove smoothed polynomial solution
 ```
 
 #### _Re-Display A* Solution_
@@ -139,7 +139,7 @@ To re-display the original solution, use the following command:
 
 
 ```
-astar.displaySolution;
+astar.displaySolution; % Display A* solution
 ```
 
 # Helpful Links
