@@ -57,6 +57,13 @@ At the end of this process, a dialog box will appear allowing the user to determ
 
 After creating the map and saving the location, the user will be asked if they would like to load the map into the workspace. Enter `y` if you would like to load the map into the workspace.
 
+The newly created map will then be displayed to the user. An example of an output map can be seen below:
+
+<p align="center">
+  <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/MapGenerator_Output.png" height="300px"/>
+</p>
+>                                   Red: Obstacles      Green: Target Location     Blue: Start Location
+
 ---
 
 ### Loading Maps into the Workspace
@@ -92,7 +99,11 @@ freeSpace = 2
 ---
 
 # Running A* Algorithm
-There are three different versions of the A* algorithm included in this repo. All of them are the same algorithm, but the first version is done in a script file, the second using MATLAB structure, and the third is also a MATLAB structure but has been optimized in order to generate a solution quicker. User the third file, `AStar_Structure_Fast.`, since this file has the most functionality.
+There are three different versions of the A* algorithm included in this repo. All of them are the same algorithm, but the first version is done in a script file, the second using MATLAB structure, and the third is also a MATLAB structure but has been optimized in order to generate a solution quicker. User the third file, `AStar_Structure_Fast.`, since this file has the most functionality. An example solution from using this file can be seen below:
+
+<p align="center">
+  <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression3.png" height="400px"/>
+</p>
 
 ### Run the Algorithm
 The A* algorithm was implemented into a MATLAB structure and can be found [here](https://github.com/FWachter/Micromouse/blob/master/astar/AStar_Structure_Fast.m "A* Algorithm Structure"). In order to work with the MATLAB structure, the user can use [this script](https://github.com/FWachter/Micromouse/blob/master/astar/AStar_Run.m "Run Algorithm") or use the following commands. 
@@ -102,6 +113,7 @@ load('<path>');
 astar.runMap(map.data,map.criteria);
 ```
 > Replace \<path\> with the path to the `.mat` file
+> Please note that all the relevant information and functions from the structure have been stored into the `astar` variable. If you change the variable name to something else, you must change `astar` with whichever name you assigned the structure for the following code snippets.
 
 If the user decides to use the run script, uncomment the desire map in the _Uncomment the desire map_ section, or input your own map using the command shown above in the __Loading Maps into the Workspace__ section.
 
@@ -141,6 +153,23 @@ To re-display the original solution, use the following command:
 ```
 astar.displaySolution; % Display A* solution
 ```
+
+#### _Adjust Optimized Path Aggression_
+The aggression of the optimized path on turns can be changed by running the following function:
+
+```
+astar.changePathAgression
+```
+
+The user will be asked to input a new path aggression, and the solutions displaying on the figure will be updated. This aggression value represents what order of a polynomial will be fitted to the convex decimator solution. Lower values will produce more aggressive turns. Below is an example of three different aggression values for a given solution. The aggression values for the graphs below are 3, 4, and 5 from left to right.
+
+<p align="center">
+  <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression3.png" height="230px"/>
+  <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression4.png" height="230px"/>
+  <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression5.png" height="230px"/>
+</p>
+>                      Blue: A* Solution      Magenta: Convex Decimator Solution      Black: Polynomial Solution
+
 
 # Helpful Links
 
