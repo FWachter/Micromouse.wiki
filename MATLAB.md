@@ -48,14 +48,30 @@ Would you like to customize the legend? (y/n)
 #### _Inputting Obstacles/Target/Start Location(s)_
 A figure will appear and the cursor will turn into a crosshair when in the map axes. The user will be asked to click on the target location, click the locations of the obstacles (right click in order to place the final obstacle), and the start location.
 
+```
+Please select the target location using the left mouse button
+```
+
+```
+Please select obstacle locations using the left mouse button, to select the last obstacle use the right mouse button
+```
+
+```
+Please select the start location using the left mouse button
+```
+
 #### _Exporting Data_
-At the end of this process, a dialog box will appear allowing the user to determine the location where the map will be save. Each map contains the following components:
+At the end of this process, a dialog box will appear allowing the user to determine the location where the map will be saved. Each map contains the following components:
 
 * Legend (for obstacles, target, start, and free spaces)
 * Criteria (1 for orthogonal movements only, 2 for both orthogonal and diagonal movements)
-* Map (contains the obstacles, target, and start locations)
+* Data (contains the obstacles, target, and start locations in an array)
 
 After creating the map and saving the location, the user will be asked if they would like to load the map into the workspace. Enter `y` if you would like to load the map into the workspace.
+
+```
+Would you like to load the map into the workspace? (y/n) 
+```
 
 The newly created map will then be displayed to the user. An example of an output map can be seen below:
 
