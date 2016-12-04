@@ -121,6 +121,9 @@ There are three different versions of the A* algorithm included in this repo. Al
   <img src="https://github.com/FWachter/Micromouse/blob/master/astar/solutionImages/AStarOutput_Agression3.png" height="400px"/>
 </p>
 
+### Example Script
+This [example script](https://github.com/FWachter/Micromouse/blob/master/exampleScript.m "Example Script") is a simple script that gives an example of how to interface with the A* algorithm class.
+
 ### Run the Algorithm
 The A* algorithm was implemented into a MATLAB structure and can be found [here](https://github.com/FWachter/Micromouse/blob/master/astar/AStar_Structure_Fast.m "A* Algorithm Structure"). In order to work with the MATLAB structure, the user can use [this script](https://github.com/FWachter/Micromouse/blob/master/astar/AStar_Run.m "Run Algorithm") or use the following commands. 
 ```
