@@ -173,6 +173,13 @@ To re-display the original solution, use the following command:
 astar.displaySolution; % Display A* solution
 ```
 
+#### _Display Direction Field_
+The movements that need to be taken by robot can be displayed using a 3D bar graph where a height of 1 represents movement in the positive y direction, 2 for movement in positive x direction, 3 for the negative y axis, and 4 for the negative x axis. This is displayed by running the following function:
+
+```
+astar.displayDirectionField
+```
+
 #### _Adjust Optimized Path Aggression_
 The aggression of the optimized path on turns can be changed by running the following function:
 
